@@ -1,0 +1,16 @@
+import type {AdminUser} from "@/types";
+
+export const adminUsers: AdminUser[] = [
+  {id: "u1", fullName: "سارا محمدی", email: "sara@yadino.app", mobile: "09123456789", role: "مدرس زیست", status: "active", subscription: "pro", creditsUsed: 124, creditsLimit: 300, lastActiveAt: "2026-05-10T09:15:00.000Z", createdAt: "2026-01-14T10:00:00.000Z"},
+  {id: "u2", fullName: "علی رضایی", email: "ali@yadino.app", mobile: "09121234567", role: "تولیدکننده محتوا", status: "active", subscription: "plus", creditsUsed: 56, creditsLimit: 120, lastActiveAt: "2026-05-10T08:10:00.000Z", createdAt: "2026-02-02T09:30:00.000Z"},
+  {id: "u3", fullName: "نرگس سلطانی", email: "narges@yadino.app", mobile: "09351234567", role: "استاد دانشگاه", status: "pending", subscription: "expert", creditsUsed: 18, creditsLimit: 900, lastActiveAt: "2026-05-08T14:00:00.000Z", createdAt: "2026-04-21T11:10:00.000Z"},
+  {id: "u4", fullName: "مهدی عباسی", email: "mehdi@yadino.app", mobile: "09190011223", role: "مدیر آموزش", status: "active", subscription: "expert", creditsUsed: 448, creditsLimit: 900, lastActiveAt: "2026-05-09T17:20:00.000Z", createdAt: "2025-12-12T15:00:00.000Z"},
+  {id: "u5", fullName: "الهام مرادی", email: "elham@yadino.app", mobile: "09201112233", role: "مدرس زبان", status: "suspended", subscription: "plus", creditsUsed: 119, creditsLimit: 120, lastActiveAt: "2026-05-03T12:40:00.000Z", createdAt: "2026-01-30T13:00:00.000Z"},
+  {id: "u6", fullName: "پویا صادقی", email: "pooya@yadino.app", mobile: "09381110099", role: "طراح دوره", status: "active", subscription: "pro", creditsUsed: 205, creditsLimit: 300, lastActiveAt: "2026-05-10T07:45:00.000Z", createdAt: "2026-02-18T16:20:00.000Z"},
+  {id: "u7", fullName: "حدیث کاظمی", email: "hadis@yadino.app", mobile: "09125557788", role: "معلم ابتدایی", status: "pending", subscription: "plus", creditsUsed: 14, creditsLimit: 120, lastActiveAt: "2026-05-07T10:05:00.000Z", createdAt: "2026-05-01T08:00:00.000Z"},
+  {id: "u8", fullName: "کامران حسینی", email: "kamran@yadino.app", mobile: "09370001122", role: "تیم سازمانی", status: "active", subscription: "expert", creditsUsed: 622, creditsLimit: 900, lastActiveAt: "2026-05-09T19:50:00.000Z", createdAt: "2025-11-11T09:00:00.000Z"},
+  {id: "u9", fullName: "زهرا شفیعی", email: "zahra@yadino.app", mobile: "09121118899", role: "مدرس شیمی", status: "active", subscription: "pro", creditsUsed: 171, creditsLimit: 300, lastActiveAt: "2026-05-10T10:10:00.000Z", createdAt: "2026-03-11T11:00:00.000Z"},
+  {id: "u10", fullName: "امیرحسین کریمی", email: "amir@yadino.app", mobile: "09124443322", role: "ادمین مؤسسه", status: "suspended", subscription: "expert", creditsUsed: 310, creditsLimit: 900, lastActiveAt: "2026-04-30T15:22:00.000Z", createdAt: "2025-10-09T14:15:00.000Z"},
+  {id: "u11", fullName: "رعنا شجاعی", email: "rana@yadino.app", mobile: "09210005566", role: "مدرس آنلاین", status: "active", subscription: "plus", creditsUsed: 72, creditsLimit: 120, lastActiveAt: "2026-05-09T09:42:00.000Z", createdAt: "2026-03-28T10:10:00.000Z"},
+  {id: "u12", fullName: "یاسر معینی", email: "yaser@yadino.app", mobile: "09123334455", role: "مشاور آموزشی", status: "active", subscription: "pro", creditsUsed: 231, creditsLimit: 300, lastActiveAt: "2026-05-10T06:50:00.000Z", createdAt: "2026-02-25T09:45:00.000Z"},
+];
